@@ -1,8 +1,3 @@
----
-title: Jessica Ho
-created: 2026-12-02
-surface: private
----
 # Jessica Ho
 
 **Product Manager, Product.ai · [Axioms.ai](https://axioms.ai)**
