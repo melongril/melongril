@@ -8,7 +8,7 @@ My path into product started in communication and editorial work (USC Annenberg,
 
 ### What I work on
 
-* **[Product.ai Buying Guides](https://product.ai/guides/) and consumer shopping tools:** Turning verified category research across 220 product categories (as of November 2026) into plain-English buying guides, product checkers ([product.ai/check](https://product.ai/check)), and interactive decision flows.
+* **[Product.ai Buying Guides](https://product.ai/guides/) and consumer shopping tools:** Turning verified category research across 220 product categories (as of November 2026) into plain-English buying guides, chatbot prototypes, and interactive decision flows.
 * **In-chat AI apps (`mcp.axioms.ai`) and [Truth Packs](https://axioms.ai/packs/):** Designing how verified product knowledge shows up inside ChatGPT, Claude, and Gemini when we do not own the outer interface, plus portable `.md` knowledge packs builders can drop straight into an LLM context window.
 * **Empirical user and search research:** Pairing weekly live buyer interviews and hand-inspected search results with structured evaluations so prototypes get tested against messy real-world questions rather than idealized prompts.
 * **Accessible, high-density working surfaces:** Interfaces built around structured trade-offs, provenance on demand, and low-glare dark-mode typography.
